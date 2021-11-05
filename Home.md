@@ -1,3 +1,3 @@
 Welcome to the mailcertificado wiki!
 
-![Esquema](https://ibb.co/HnfNd5L)
+![Esquema](https://i.ibb.co/18ts6FY/mailcertificado.jpg)
