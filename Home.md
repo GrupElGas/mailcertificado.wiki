@@ -1,3 +1,3 @@
 Welcome to the mailcertificado wiki!
 
-![esquema](https://docs.google.com/drawings/d/1E5Ui_Kzr6uFUhR_QBC9AwIxPdNylJxWHouqIZOtsMfg/edit?usp=sharing)
+![Esquema](https://drive.google.com/file/d/1G-YnnRBxYH783u9eZpU7y7neBBhcXAGs/view?usp=sharing)
